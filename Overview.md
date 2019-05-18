@@ -1,1 +1,3 @@
-a
+Some people go to the gyms and go into specific workout rooms for activities like Yoga, Pilates, Aerobics, and other classes structured to workout people by methods that may not naturally be tested by normally lifting weights and using the machines. 
+
+The idea I am trying to conduct is making a light system that will go with the specific workouts that are going on in the studio at that particular moment. For example, during yoga that can hold a solid low red light while stretching out, or during a vigorous cross-fit training exercise video, the music leads the LEDs to keep pace with the music. 
