@@ -1,0 +1,3 @@
+Trying to add complexity to the simple LED color changes on the Arduino came from making the presets. The remote controller that came with the remote gave the ability to have X presets, but you had to code them into the system. Beyond the simple hard lights and blink lights, it took a while to think of ideas of how to innovate the design even more. 
+
+Beyond that, implementing the bluetooth capability was also a struggle because the receiver didn't have a very strong signal strength. You virtually had to change the system holding the remote right next to the receiver to help it understand what you wanted it to do.
